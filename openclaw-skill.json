@@ -1,0 +1,10 @@
+{
+  "name": "autoresearch",
+  "version": "0.1.0",
+  "description": "Autonomous agent self-evolution through experimentation",
+  "entry": "SKILL.md",
+  "tags": ["ai", "agent", "evolution", "autonomous", "experimentation", "karpathy"],
+  "author": "sudabg",
+  "license": "MIT",
+  "homepage": "https://github.com/sudabg/autoevolve"
+}
